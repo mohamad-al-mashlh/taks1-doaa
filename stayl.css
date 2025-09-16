@@ -1,0 +1,81 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(135deg, #6e3bcf, #2c2fdd); /* تدرج لوني */
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: sans-serif;
+}
+
+/* إعدادات الدوائر */
+.circle {
+  position: absolute;
+  border-radius: 50%; /* يجعل الشكل دائري */
+  background: rgba(255, 255, 255, 0.1); /* لون شفاف */
+  backdrop-filter: blur(10px); /* تأثير الضباب */
+}
+
+/* تحديد حجم ومكان كل دائرة */
+.circle1 {
+  width: 200px;
+  height: 200px;
+  color: rgba(50, 124, 194, 0.925);
+  background-color: rgba(245, 100, 168, 0.603);
+  top: 10%;
+  left: 15%;
+    backdrop-filter: box-shadow(15px); 
+}
+
+.circle2 {
+  width: 150px;
+  height: 150px;
+  bottom: 20%;
+  right: 10%;
+}
+
+.circle3 {
+  width: 150px;
+  height: 150px;
+  background-color: rgb(234, 0, 255);
+  bottom: 20%;
+  right: 50%;
+  top: 50%;
+  transform: translate(-50% ,50%);
+}
+.circle4 {
+  width: 150px;
+  height: 150px;
+  background-color: rgb(212, 0, 255);
+  bottom: 20%;
+  left: 30%;
+  top: 0%;
+  transform: translate(-50% ,-50%);
+}
+.circle5 {
+     width: 200px;  
+  height:200px; 
+  background-color: rgb(255, 0, 191);
+  bottom: 20%;
+  right: 30%;
+  top: 18%;
+  transform: translate(-50% ,-50%);
+}
+
+/* إعدادات البطاقة الزجاجية */
+.glass-card {
+  width: 300px;
+  height: 200px;
+  background: rgba(255, 255, 255, 0.15); /* خلفية شفافة */
+  border-radius: 20px; /* زوايا ناعمة */
+  border: 1px solid rgba(255, 255, 255, 0.3); /* حدود خفيفة */
+  backdrop-filter: blur(15px); /* تأثير الزجاج الضبابي */
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2); /* ظل لإعطاء عمق */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  font-size: 24px;
+  text-align: center;
+}
